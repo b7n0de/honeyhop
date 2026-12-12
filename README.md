@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="honeyhop" src="art/brand/honeyhop.svg" width="460">
+<img alt="honeyhop" src="art/brand/honeyhop_c.svg" width="460">
 
 </div>
 

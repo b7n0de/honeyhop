@@ -9,7 +9,7 @@
 A small, cute flying game: a bee carries pollen from one flower to the flower that calls for it, flaps against gravity, lands
 softly with her legs out and refuels on nectar. Single screen, honeycomb style, easy to start and hard to master.
 
-**Status: early.** This repository holds the plan and the first building blocks. There is no playable version yet.
+**Status: early, version 0.0.2.** This repository holds the plan and the first building blocks. There is no playable version yet.
 
 ## Where you can play
 

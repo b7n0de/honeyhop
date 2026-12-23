@@ -14,7 +14,9 @@ Thank you for wanting to join the swarm.
 1. Open an issue first for anything larger than a small fix.
 2. Keep pull requests small and focused.
 3. Code is MIT, levels and artwork are CC BY 4.0. By contributing you agree to license your contribution under these terms.
-4. Add yourself to `CREDITS.md` in the same pull request if you like.
+4. A change to the game or to its page raises the number in `VERSION` and in the status line of the README. `python3
+   scripts/check_version.py` compares the two. Version 0.1.0 is reserved for the first playable level.
+5. Add yourself to `CREDITS.md` in the same pull request if you like.
 
 ## Rules of the game design
 

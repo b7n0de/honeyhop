@@ -7,7 +7,8 @@ One number for the game and its page. It is in `VERSION`, in the status line of 
 
 The page, live since 26 December 2026, 12:03 UTC. There is still no playable version.
 
-- The bee has speech bubbles: "Which flower is she still missing?" and "She's about to take off".
+- Each visit opens with one of three greetings, chosen at random. "Which flower is she still missing?" is a new headline.
+- Without JavaScript the page shows a still scene and its introduction in both languages.
 - The text invites ideas for a level, a flower or a trick, and links to the ideas in the discussions of this repository.
 - Small icons for browser tabs and home screens.
 - The number of the version stands at the foot of the page and in `version.txt`.
